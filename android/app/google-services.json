@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "615320314976",
+    "firebase_url": "https://mob-flutter-app-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mob-flutter-app",
+    "storage_bucket": "mob-flutter-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615320314976:android:262f455baa9d86e53c0f05",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwuvb9QELicG5MiYY6_ZutTKlXTUC3KiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615320314976:android:8daf6113c3a32c6c3c0f05",
+        "android_client_info": {
+          "package_name": "flutterlab2.pkg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwuvb9QELicG5MiYY6_ZutTKlXTUC3KiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
